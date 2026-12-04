@@ -1,0 +1,229 @@
+{
+  "site": {
+    "name": "Fahad Baig",
+    "title": "Photographer \u00b7 Cinematographer \u00b7 Drone Operator",
+    "tagline": "Products. Spaces. People. Stories from the ground and above.",
+    "heroImages": [
+      "assets/images/real-estate/interior-wide.webp",
+      "assets/images/events/floral-performer.webp",
+      "assets/images/travel/lisbon-tram-wide.webp",
+      "assets/images/travel/nazare-aerial.webp"
+    ],
+    "heroLabels": [
+      "Real Estate & Architecture",
+      "Events & Culture",
+      "Travel & Street",
+      "Drone & Landscape"
+    ],
+    "availability": "Available for freelance commissions, brand content, event coverage and property assignments."
+  },
+  "about": {
+    "intro": "I am Fahad Baig, a photographer, videographer and content creator working across real estate, events, fashion, sports, travel and brand media.",
+    "body": "My approach combines camera, lighting and movement with editing, colour grading and AI-assisted visual workflows. I work from planning and capture through to post-production, building visual stories that feel polished, commercial and cinematic.",
+    "location": "Based in Delhi \u00b7 Experience in India and Portugal"
+  },
+  "services": [
+    {
+      "title": "Real Estate & Architecture",
+      "text": "Interior, exterior and walkthrough visuals for developers, brokers and hospitality properties."
+    },
+    {
+      "title": "Events & Performances",
+      "text": "Coverage of cultural events, school shows, stage performances and live moments."
+    },
+    {
+      "title": "Sports & Action",
+      "text": "Fast, high-energy stills and motion content that preserve timing, emotion and movement."
+    },
+    {
+      "title": "Travel, Lifestyle & Drone",
+      "text": "Destination imagery, city stories and aerial visuals that add scale and atmosphere."
+    }
+  ],
+  "contact": {
+    "email": "ifahadbaig93@gmail.com",
+    "whatsapp": "+91-9911224141",
+    "portfolioPdf": "assets/docs/Fahad-Baig-Portfolio-2026.pdf"
+  },
+  "experience": [
+    {
+      "role": "Social Media Manager \u00b7 Photography & Videography",
+      "company": "Crystal Dresses",
+      "period": "2026 \u2013 Present"
+    },
+    {
+      "role": "Videographer \u00b7 Real Estate & Fashion",
+      "company": "Hermain Info Media Pvt. Ltd.",
+      "period": "2019 \u2013 2024"
+    },
+    {
+      "role": "Brand Media & Content",
+      "company": "Mouajza / Charmant",
+      "period": "Project-based"
+    }
+  ],
+  "gear": [
+    "Sony FX5",
+    "Sony A7 III",
+    "Sigma 24\u201370mm f/2.8 DG DN II",
+    "Sigma 70\u2013200mm f/2.8 DG DN OS Sports",
+    "DJI RS5",
+    "Professional lighting, audio and drone setup"
+  ],
+  "photos": [
+    {
+      "id": 1,
+      "src": "assets/images/events/parade-child.webp",
+      "alt": "Child waving from vintage car during parade",
+      "category": "Events",
+      "title": "Cultural Parade",
+      "description": "A candid moment from a vibrant parade, balancing emotion, colour and crowd energy.",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "src": "assets/images/events/floral-performer.webp",
+      "alt": "Performer in floral costume at parade",
+      "category": "Events",
+      "title": "Floral Performer",
+      "description": "Bright, high-energy event coverage focused on expression, costume and atmosphere.",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "src": "assets/images/performance/duo-pose.webp",
+      "alt": "Two dancers posing on stage",
+      "category": "Performance",
+      "title": "Duo Performance",
+      "description": "Clean stage lighting and precise framing for performance photography.",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "src": "assets/images/performance/school-dance-1.webp",
+      "alt": "School dance performance on stage",
+      "category": "Performance",
+      "title": "School Performance I",
+      "description": "Capturing motion and expression in live school performances.",
+      "featured": false
+    },
+    {
+      "id": 5,
+      "src": "assets/images/performance/school-dance-2.webp",
+      "alt": "School dance performance on stage",
+      "category": "Performance",
+      "title": "School Performance II",
+      "description": "Performance coverage with clean separation and strong stage contrast.",
+      "featured": false
+    },
+    {
+      "id": 6,
+      "src": "assets/images/sports/butterfly-race.webp",
+      "alt": "Swimmer racing in butterfly stroke",
+      "category": "Sports",
+      "title": "Butterfly Race",
+      "description": "Fast-action sports coverage focused on timing and impact.",
+      "featured": true
+    },
+    {
+      "id": 7,
+      "src": "assets/images/sports/dive-start.webp",
+      "alt": "Swimmers diving into pool at race start",
+      "category": "Sports",
+      "title": "Race Start",
+      "description": "Split-second action captured at the moment of launch.",
+      "featured": false
+    },
+    {
+      "id": 8,
+      "src": "assets/images/sports/swim-blocks.webp",
+      "alt": "Swimmers on starting blocks preparing to dive",
+      "category": "Sports",
+      "title": "Ready on the Blocks",
+      "description": "Pre-race tension and form documented with a clean sports editorial feel.",
+      "featured": false
+    },
+    {
+      "id": 9,
+      "src": "assets/images/real-estate/ocean-kitchen-view.webp",
+      "alt": "Minimal interior with ocean view",
+      "category": "Real Estate",
+      "title": "Open Plan with Ocean View",
+      "description": "Interior photography shaped by light, space and architectural lines.",
+      "featured": true
+    },
+    {
+      "id": 10,
+      "src": "assets/images/real-estate/living-dining.webp",
+      "alt": "Modern living and dining area with sea view",
+      "category": "Real Estate",
+      "title": "Modern Living Area",
+      "description": "Premium real estate imagery designed to sell space and atmosphere.",
+      "featured": false
+    },
+    {
+      "id": 11,
+      "src": "assets/images/real-estate/interior-wide.webp",
+      "alt": "Large interior with staircase and sea view",
+      "category": "Real Estate",
+      "title": "Interior Wide Frame",
+      "description": "Balanced architectural framing for luxury property coverage.",
+      "featured": false
+    },
+    {
+      "id": 12,
+      "src": "assets/images/real-estate/terrace-seating.jpg",
+      "alt": "Terrace seating with sea view",
+      "category": "Real Estate",
+      "title": "Sea View Terrace",
+      "description": "Outdoor lifestyle imagery for hospitality and property marketing.",
+      "featured": false
+    },
+    {
+      "id": 13,
+      "src": "assets/images/real-estate/exterior-pool.webp",
+      "alt": "Modern white building with pool",
+      "category": "Real Estate",
+      "title": "Exterior & Pool",
+      "description": "Architecture and exterior coverage with a premium, clean visual language.",
+      "featured": false
+    },
+    {
+      "id": 14,
+      "src": "assets/images/travel/lisbon-tram-wide.webp",
+      "alt": "Night photograph of Lisbon tram on city street",
+      "category": "Travel",
+      "title": "Lisbon Tram at Night",
+      "description": "Street and travel imagery with cinematic lighting and mood.",
+      "featured": true
+    },
+    {
+      "id": 15,
+      "src": "assets/images/travel/lisbon-tram-vertical.webp",
+      "alt": "Vertical night photograph of Lisbon tram",
+      "category": "Travel",
+      "title": "Lisbon Tram Portrait",
+      "description": "A vertical city frame designed for strong editorial impact.",
+      "featured": false
+    },
+    {
+      "id": 16,
+      "src": "assets/images/travel/bridge-view.webp",
+      "alt": "Bridge over water landscape view",
+      "category": "Travel",
+      "title": "Bridge View",
+      "description": "Landscape and destination imagery with a cinematic grade.",
+      "featured": false
+    },
+    {
+      "id": 17,
+      "src": "assets/images/travel/nazare-aerial.webp",
+      "alt": "Aerial photograph of coastline and city at sunset",
+      "category": "Travel",
+      "title": "Nazar\u00e9 Aerial",
+      "description": "Drone photography capturing scale, geography and atmosphere.",
+      "featured": true
+    }
+  ],
+  "videos": []
+}

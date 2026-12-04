@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fahad Baig — photographer, cinematographer and drone operator creating premium visual stories across real estate, events, performance, sports and travel.">
+  <meta property="og:title" content="Fahad Baig | Photography & Cinematography">
+  <meta property="og:description" content="Selected photography and visual storytelling work across India and Portugal.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0d0f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+  <title>Fahad Baig — Photography & Cinematography</title>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Fahad Baig home">Fahad Baig</a>
+    <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media" id="heroMedia"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-inner">
+        <p class="eyebrow">Selected Work / 2026</p>
+        <h1>Photography &<br>cinematic visuals<br>for freelance clients.</h1>
+        <p class="hero-copy" id="heroTagline"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore work</a>
+          <a class="button" id="portfolioPdfHero" href="#contact">Download portfolio</a>
+        </div>
+      </div>
+      <div class="hero-badge">
+        <span id="heroLabel">Real Estate & Architecture</span>
+      </div>
+    </section>
+
+    <section class="intro-strip">
+      <div>
+        <span class="kicker">General Mix</span>
+        <strong>Events, performances, sports, real estate, travel and drone imagery.</strong>
+      </div>
+      <div>
+        <span class="kicker">Available for</span>
+        <strong id="availabilityText"></strong>
+      </div>
+    </section>
+
+    <section class="section featured">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Featured categories</p>
+          <h2>A broad, commercial eye.</h2>
+        </div>
+        <p>I work across stills and motion, shaping visuals that feel clean, polished and useful for real clients.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Real Estate</h3>
+          <p>Luxury interiors, architecture, exteriors and property storytelling.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Events & Culture</h3>
+          <p>Colour, crowd energy, candid moments and polished event coverage.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Performance</h3>
+          <p>Dance, school showcases and stage moments captured with timing and clarity.</p>
+        </article>
+        <article class="feature-card">
+          <h3>Sports & Action</h3>
+          <p>Fast moments, clean timing and high-impact stills built around motion.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected work</p>
+          <h2>Photography portfolio.</h2>
+        </div>
+        <p>Built from real assignments and portfolio pieces across India and Portugal.</p>
+      </div>
+      <div class="filter-bar" id="filterBar" aria-label="Filter photography categories"></div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">What I offer</p>
+          <h2>Services for freelance clients.</h2>
+        </div>
+        <p>From capture to final delivery — still photography, motion content, editing and presentation-ready assets.</p>
+      </div>
+      <div class="service-grid" id="serviceGrid"></div>
+    </section>
+
+    <section class="section film-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Films & motion</p>
+          <h2>Video support is ready.</h2>
+        </div>
+        <p>This build is ready for showreels, YouTube embeds, Vimeo links or MP4 uploads whenever you want to add them.</p>
+      </div>
+      <div class="film-placeholder">
+        <div>
+          <h3>Need motion work?</h3>
+          <p>Real estate walkthroughs, fashion reels, event highlights, commercial edits and drone sequences can be added here next.</p>
+        </div>
+        <a class="button button-primary" href="mailto:ifahadbaig93@gmail.com?subject=Showreel%20Request">Request showreel</a>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-layout">
+        <div>
+          <p class="eyebrow">About</p>
+          <h2>Visuals with a commercial purpose.</h2>
+        </div>
+        <div class="about-copy">
+          <p class="lead" id="aboutIntro"></p>
+          <p id="aboutBody"></p>
+          <p class="muted" id="aboutLocation"></p>
+          <div class="columns">
+            <div>
+              <h3>Experience</h3>
+              <div id="experienceList" class="stack-list"></div>
+            </div>
+            <div>
+              <h3>Core gear</h3>
+              <ul id="gearList" class="gear-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Let’s create something polished, useful and memorable.</h2>
+      <p class="contact-copy">Available for freelance projects, collaborations and commissioned visual work.</p>
+      <div class="contact-actions">
+        <a class="button button-primary" id="emailLink" href="#">Email me</a>
+        <a class="button" id="whatsappLink" href="#">WhatsApp</a>
+        <a class="button" id="portfolioPdfContact" href="#">Download portfolio PDF</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year"></span> Fahad Baig</span>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close viewer">×</button>
+    <img id="lightboxImage" alt="">
+    <div class="lightbox-meta">
+      <strong id="lightboxTitle"></strong>
+      <p id="lightboxDescription"></p>
+    </div>
+  </dialog>
+</body>
+</html>
